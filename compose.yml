@@ -66,7 +66,7 @@ services:
     logging: *container-logging
 
   playit:
-    image: ghcr.io/playit-cloud/playit-agent@sha256:29862011f13e6e30c20829261eb52aa9b334598892f1cf2be0790680691b90fd
+    image: ghcr.io/playit-cloud/playit-agent@sha256:687c4c49cfff72715f61b2ab4a0a2cde8b4c26dafb717ab2f9f4d848ab0f234b
     container_name: playit
     # service 名を省略した compose up では外部公開しない
     profiles: ["public"]
